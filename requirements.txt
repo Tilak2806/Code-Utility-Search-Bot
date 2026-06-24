@@ -1,0 +1,8 @@
+flask
+pymongo
+pinecone
+sentence-transformers
+python-dotenv
+torch
+transformers
+numpy
