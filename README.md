@@ -1,24 +1,19 @@
 # Code Utility Search Bot
 
-A Flask-based semantic search system that automatically synchronizes MongoDB documents with Pinecone vector database using Sentence Transformers embeddings.
+## Overview
+A Flask-based semantic search engine that synchronizes MongoDB documents with Pinecone vector database using Sentence Transformers embeddings.
 
 ## Features
-
-- Real-time MongoDB monitoring
-- Automatic vector embedding generation
-- Pinecone synchronization
-- Semantic search API
-- Flask REST endpoints
+- Semantic Search
+- MongoDB Change Streams
+- Pinecone Vector Storage
+- Automatic Embedding Generation
+- Flask REST APIs
 
 ## Tech Stack
+Python, Flask, MongoDB, Pinecone, Sentence Transformers
 
-- Python
-- Flask
-- MongoDB
-- Pinecone
-- Sentence Transformers
-
-## Project Architecture
+## Architecture
 
 MongoDB
 ↓
@@ -29,8 +24,3 @@ Sentence Transformer
 Pinecone
 ↓
 Semantic Search API
-
-## Installation
-
-```bash
-pip install -r requirements.txt
